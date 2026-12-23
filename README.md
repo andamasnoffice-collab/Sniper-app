@@ -1,29 +1,29 @@
-# Lelang Sniper Monitor
+# Sniper-app — Pendamping Open Bidding
 
-Website pemantauan lelang Open Bidding. Dibuat sebagai alat bantu pribadi untuk mencatat objek lelang, menghitung estimasi kenaikan bid, memantau waktu penutupan, dan memberikan pengingat browser.
+Website pendamping untuk membantu peserta menyiapkan penawaran menjelang penutupan lelang. Aplikasi bukan layanan resmi KPKNL atau lelang.go.id.
 
-## Fitur awal
-- Tambah, ubah, dan hapus objek lelang.
-- Catat URL portal resmi, KPKNL/lokasi, jenis objek, nilai limit, bid tertinggi, kelipatan bid, anggaran maksimum, dan waktu penutupan.
-- Filter berdasarkan nama/lokasi, jenis objek, dan status.
-- Hitung mundur penutupan.
-- Notifikasi browser pada 30, 10, dan 3 detik sebelum penutupan (selama halaman terbuka dan browser mengizinkan notifikasi).
-- Layout responsif untuk ponsel dan desktop.
-- Data disimpan di localStorage browser pada perangkat yang digunakan.
+## Fitur
+- Catat objek lelang, URL resmi, KPKNL, nilai limit, bid tertinggi, kelipatan, anggaran maksimum, dan waktu penutupan.
+- Hitung mundur dan pengingat browser pada 30, 10, dan 3 detik sebelum penutupan (selama halaman aktif dan browser mengizinkan).
+- Kalkulator BID cepat: hitung bid tertinggi + kelipatan, validasi batas maksimum, salin nominal, dan buka halaman lelang resmi.
+- Data daftar pantauan tersimpan lokal di browser/perangkat.
+- Tampilan responsif untuk ponsel dan desktop.
 
-## Menjalankan
-Buka `index.html` melalui GitHub Pages atau server statis. Tidak membutuhkan backend untuk versi awal.
+## Penggunaan
+1. Tambahkan objek lelang dan masukkan URL halaman lot resmi.
+2. Catat bid tertinggi yang terlihat pada portal serta kelipatan sesuai ketentuan lot.
+3. Masukkan batas maksimum anggaran.
+4. Saat akan menawar, perbarui nilai tertinggi secara manual pada kalkulator BID cepat.
+5. Tekan **Hitung & siapkan BID**, salin nominal, lalu buka portal resmi.
+6. Periksa kembali angka dan ketentuan, tempel nominal pada form portal, dan konfirmasi penawaran sendiri.
 
-### Aktifkan GitHub Pages
-1. Buka **Settings → Pages** di repository.
-2. Pada **Build and deployment**, pilih **Deploy from a branch**.
-3. Pilih branch **main** dan folder **/(root)**, lalu Save.
-4. Tunggu proses publikasi. URL situs akan tampil di bagian Pages.
+## GitHub Pages
+Pilih Settings → Pages → Deploy from a branch → branch `main` → folder `/(root)` → Save.
 
-## Batasan dan penggunaan
-- Aplikasi ini hanya alat pemantauan dan pengingat; bukan situs atau layanan resmi KPKNL.
-- Tidak melakukan scraping, login otomatis, klik tombol BID, atau pengiriman penawaran otomatis.
-- Nilai bid tertinggi dan data objek harus diperbarui sendiri berdasarkan informasi yang boleh diakses pada portal resmi.
-- Perkiraan bid berikut = bid tertinggi yang dicatat + kelipatan bid yang dimasukkan. Verifikasi ketentuan kenaikan penawaran pada setiap lelang.
-- Pengingat hanya berjalan saat halaman terbuka. Browser dapat membatasi timer/notifikasi jika tab tidur atau perangkat terkunci.
-- Data lokal tidak otomatis tersinkron antarperangkat. Hindari memasukkan informasi sensitif.
+## Batasan dan kepatuhan
+- Aplikasi tidak melakukan scraping, login otomatis, otomasi klik, atau pengiriman penawaran.
+- Tidak ada jaminan data bid real-time. Angka tertinggi harus diperbarui sendiri dari portal resmi.
+- Kalkulasi hanya benar jika kelipatan bid yang dimasukkan sesuai ketentuan lot. Verifikasi sebelum mengajukan penawaran.
+- Browser/perangkat dapat menunda timer dan notifikasi saat tab tidur atau layar terkunci. Jangan mengandalkan notifikasi sebagai satu-satunya pengingat.
+- Penawaran hanya dianggap diajukan setelah Anda menyelesaikan proses konfirmasi di portal resmi.
+- Data lokal tidak otomatis tersinkron antarperangkat.
